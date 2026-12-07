@@ -1,0 +1,33 @@
+
+[
+  {
+    "schema_version": "1.0",
+    "anomaly_id": "ANOM-001",
+    "window_start": "2017-05-16T00:05:00Z",
+    "window_end": "2017-05-16T00:10:00Z",
+    "window_size_s": 300,
+    "service": "nova.compute.manager",
+    "instance_ids": [],
+    "signals": [
+      {
+        "signal": "log_rate",
+        "observed": 180,
+        "baseline_mean": 120,
+        "baseline_std": 20,
+        "z_score": 3.0
+      }
+    ],
+    "score": 0.92,
+    "severity": "high",
+    "summary": "Unusual increase in log activity detected.",
+    "evidence": [
+      {
+        "timestamp": "2017-05-16T00:07:00Z",
+        "service": "nova.compute.manager",
+        "level": "WARNING",
+        "message": "Illustrative warning evidence for dashboard testing."
+      }
+    ],
+    "dataset_split": "abnormal"
+  }
+]

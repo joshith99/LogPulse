@@ -1,0 +1,25 @@
+
+[
+  {
+    "window_start": "2017-05-16T00:00:00Z",
+    "window_size_s": 300,
+    "total": 120,
+    "service": "nova.compute.manager",
+    "error_count": 0,
+    "warning_count": 3,
+    "avg_response_time_s": 0.25,
+    "p95_response_time_s": 0.8,
+    "dataset_split": "normal"
+  },
+  {
+    "window_start": "2017-05-16T00:05:00Z",
+    "window_size_s": 300,
+    "total": 180,
+    "service": "nova.compute.manager",
+    "error_count": 2,
+    "warning_count": 8,
+    "avg_response_time_s": 0.6,
+    "p95_response_time_s": 1.4,
+    "dataset_split": "abnormal"
+  }
+]
